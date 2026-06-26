@@ -1,0 +1,41 @@
+@import "tailwindcss";
+
+@font-face {
+  font-family: 'Gyahegi';
+  src: url('/fonts/Gyahegi.otf') format('opentype');
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+
+@theme {
+  --color-navy: #0B1B3D;
+  --color-navy-light: #1A2B50;
+  --color-beige: #F9F6F0;
+  --color-beige-dark: #E6DFD3;
+  --color-accent-gold: #C5A880;
+
+  --font-gyahegi: 'Gyahegi', serif;
+  --font-serif: "Playfair Display", serif;
+  --font-sans: "Outfit", sans-serif;
+}
+
+@layer base {
+  body {
+    background-color: var(--color-beige);
+    color: var(--color-navy);
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    line-height: 1.7; /* Increased line-height for body text for better readability */
+  }
+  
+  h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-serif);
+    letter-spacing: 0.02em; /* Slightly wider tracking for the serif font to make it look premium */
+    line-height: 1.4; /* Relaxed leading to fix overlapping Gyahegi ascenders/descenders */
+    margin-bottom: 0.5em; /* Consistent bottom margin */
+  }
+  
+  h1 { letter-spacing: 0.05em; } /* Even wider tracking for main headers */
+}
