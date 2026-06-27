@@ -152,7 +152,7 @@ export default function Home() {
               </h2>
               <div className="space-y-10 mt-12">
                 <div className="flex gap-6 items-start group">
-                  <div className="flex-shrink-0 w-12 h-12 rounded-full border border-[#C5A880]/30 flex items-center justify-center text-[#C5A880] group-hover:bg-[#C5A880] group-hover:text-white transition-colors duration-300 shadow-sm">
+                  <div className="flex-shrink-0 w-12 h-12 rounded-full border-2 border-[var(--color-navy)] flex items-center justify-center text-[var(--color-navy)] font-bold text-xl group-hover:bg-[var(--color-navy)] group-hover:text-white transition-colors duration-300 shadow-sm">
                     <span className="font-serif text-lg">1</span>
                   </div>
                   <div>
@@ -161,7 +161,7 @@ export default function Home() {
                   </div>
                 </div>
                 <div className="flex gap-6 items-start group">
-                  <div className="flex-shrink-0 w-12 h-12 rounded-full border border-[#C5A880]/30 flex items-center justify-center text-[#C5A880] group-hover:bg-[#C5A880] group-hover:text-white transition-colors duration-300 shadow-sm">
+                  <div className="flex-shrink-0 w-12 h-12 rounded-full border-2 border-[var(--color-navy)] flex items-center justify-center text-[var(--color-navy)] font-bold text-xl group-hover:bg-[var(--color-navy)] group-hover:text-white transition-colors duration-300 shadow-sm">
                     <span className="font-serif text-lg">2</span>
                   </div>
                   <div>
@@ -170,7 +170,7 @@ export default function Home() {
                   </div>
                 </div>
                 <div className="flex gap-6 items-start group">
-                  <div className="flex-shrink-0 w-12 h-12 rounded-full border border-[#C5A880]/30 flex items-center justify-center text-[#C5A880] group-hover:bg-[#C5A880] group-hover:text-white transition-colors duration-300 shadow-sm">
+                  <div className="flex-shrink-0 w-12 h-12 rounded-full border-2 border-[var(--color-navy)] flex items-center justify-center text-[var(--color-navy)] font-bold text-xl group-hover:bg-[var(--color-navy)] group-hover:text-white transition-colors duration-300 shadow-sm">
                     <span className="font-serif text-lg">3</span>
                   </div>
                   <div>
